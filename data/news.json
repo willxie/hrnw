@@ -1,20 +1,237 @@
 {
-  "updatedAt": "2026-12-05T01:41:38.211378+00:00",
+  "updatedAt": "2026-12-05T10:29:32.115912+00:00",
   "stories": [
     {
-      "id": 50753784,
-      "title": "You probably don't care about Unix File Mode and octmode bitwise comparison",
+      "id": 50717836,
+      "title": "Diving Lock 21: a submerged Victorian canal lock on the St Lawrence River",
       "score": 4,
       "descendants": 0,
       "homepage": true,
+      "time": 1796466208,
+      "url": "https://davidgibbins.com/journal/2016/4/8/diving-lock-21-a-submerged-victorian-canal-lock-on-the-st-lawrence-river-canada"
+    },
+    {
+      "id": 50771319,
+      "title": "California to require businesses to provide customers with human support",
+      "score": 16,
+      "descendants": 0,
+      "homepage": true,
+      "time": 1796464878,
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+    },
+    {
+      "id": 50723145,
+      "title": "Making cement in seconds just needs a big microwave",
+      "score": 24,
+      "descendants": 11,
+      "homepage": true,
+      "time": 1796462571,
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
+    },
+    {
+      "id": 50726654,
+      "title": "Hammering Pins in Harmony – Printing with the ImageWriter II",
+      "score": 7,
+      "descendants": 1,
+      "homepage": false,
+      "time": 1796458974,
+      "url": "http://nerdlypleasures.blogspot.com/2026/11/hammering-pins-in-harmony-printing-with.html"
+    },
+    {
+      "id": 50770612,
+      "title": "FreeHand",
+      "score": 53,
+      "descendants": 27,
+      "homepage": true,
+      "time": 1796458848,
+      "url": "https://microsoft.github.io/FreeHand/"
+    },
+    {
+      "id": 50770970,
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "score": 210,
+      "descendants": 55,
+      "homepage": true,
+      "time": 1796457527,
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+    },
+    {
+      "id": 50770896,
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "score": 86,
+      "descendants": 10,
+      "homepage": true,
+      "time": 1796456104,
+      "url": "https://blog.cr.yp.to/20220805-nsa.html"
+    },
+    {
+      "id": 50746337,
+      "title": "The IceCube Neutrino Observatory",
+      "score": 19,
+      "descendants": 3,
+      "homepage": true,
+      "time": 1796455348,
+      "url": "https://icecube.wisc.edu/science/icecube/"
+    },
+    {
+      "id": 50719049,
+      "title": "Termite Mounds as Colimits",
+      "score": 4,
+      "descendants": 0,
+      "homepage": false,
+      "time": 1796451706,
+      "url": "https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html"
+    },
+    {
+      "id": 50770684,
+      "title": "Pipedream Cybersecurity Incident",
+      "score": 24,
+      "descendants": 2,
+      "homepage": true,
+      "time": 1796450456,
+      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
+    },
+    {
+      "id": 50770393,
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "score": 111,
+      "descendants": 33,
+      "homepage": true,
+      "time": 1796449081,
+      "url": "https://bspicesim.com/"
+    },
+    {
+      "id": 50729996,
+      "title": "Snowflake bill has a quiet line for every copy",
+      "score": 3,
+      "descendants": 0,
+      "homepage": false,
+      "time": 1796448478,
+      "url": "https://medium.com/@yanivleven/your-snowflake-bill-has-a-quiet-line-for-every-copy-7d3799efaaf9"
+    },
+    {
+      "id": 50729878,
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "score": 42,
+      "descendants": 3,
+      "homepage": true,
+      "time": 1796448151,
+      "url": "https://nand2mario.github.io/posts/2026/z86/"
+    },
+    {
+      "id": 50770294,
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "score": 117,
+      "descendants": 45,
+      "homepage": true,
+      "time": 1796447760,
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+    },
+    {
+      "id": 50770069,
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "score": 45,
+      "descendants": 63,
+      "homepage": false,
+      "time": 1796444815,
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html"
+    },
+    {
+      "id": 50748207,
+      "title": "The Demise of Deno",
+      "score": 57,
+      "descendants": 42,
+      "homepage": false,
+      "time": 1796444462,
+      "url": "https://kitsonkelly.com/posts/demise-of-deno"
+    },
+    {
+      "id": 50769052,
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "score": 127,
+      "descendants": 88,
+      "homepage": true,
+      "time": 1796443841,
+      "url": "https://andonlabs.com/evals/mmm-bench"
+    },
+    {
+      "id": 50769564,
+      "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+      "score": 30,
+      "descendants": 1,
+      "homepage": true,
+      "time": 1796443094,
+      "url": "https://www.triplebit.org/blog/pqc-2026-caddy/"
+    },
+    {
+      "id": 50717056,
+      "title": "Removed story",
+      "score": 8,
+      "descendants": 0,
+      "homepage": false,
+      "time": 1796440757,
+      "dead": true,
+      "url": "https://news.ycombinator.com/item?id=50717056"
+    },
+    {
+      "id": 50739109,
+      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "score": 38,
+      "descendants": 15,
+      "homepage": false,
+      "time": 1796437089,
+      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html"
+    },
+    {
+      "id": 50769342,
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "score": 199,
+      "descendants": 123,
+      "homepage": true,
+      "time": 1796436071,
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+    },
+    {
+      "id": 50769114,
+      "title": "Millennium Prize Problems Update",
+      "score": 37,
+      "descendants": 15,
+      "homepage": false,
+      "time": 1796435907,
+      "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+    },
+    {
+      "id": 50769304,
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "score": 122,
+      "descendants": 46,
+      "homepage": true,
+      "time": 1796435647,
+      "url": "https://tinybrowser.ericc.ch/"
+    },
+    {
+      "id": 50769076,
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "score": 97,
+      "descendants": 1,
+      "homepage": false,
+      "time": 1796435647,
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+    },
+    {
+      "id": 50753784,
+      "title": "You probably don't care about Unix File Mode and octmode bitwise comparison",
+      "score": 9,
+      "descendants": 1,
+      "homepage": false,
       "time": 1796433478,
       "url": "https://delicate-pegasus-aac583.netlify.app/posts/octmode.html"
     },
     {
       "id": 50768834,
       "title": "My OpenAI Dot made a discovery without me asking",
-      "score": 78,
-      "descendants": 12,
+      "score": 600,
+      "descendants": 282,
       "homepage": true,
       "time": 1796432770,
       "url": "https://echo.ls/dots-cwc/"
@@ -22,8 +239,8 @@
     {
       "id": 50767519,
       "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "score": 53,
-      "descendants": 6,
+      "score": 194,
+      "descendants": 32,
       "homepage": true,
       "time": 1796430865,
       "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
@@ -31,17 +248,17 @@
     {
       "id": 50767641,
       "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "score": 97,
-      "descendants": 46,
-      "homepage": true,
+      "score": 194,
+      "descendants": 145,
+      "homepage": false,
       "time": 1796427331,
       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
     },
     {
       "id": 50767789,
       "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "score": 98,
-      "descendants": 43,
+      "score": 265,
+      "descendants": 104,
       "homepage": true,
       "time": 1796424543,
       "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
@@ -49,26 +266,26 @@
     {
       "id": 50767154,
       "title": "Post-Quantum GitHub SSH",
-      "score": 33,
-      "descendants": 19,
-      "homepage": true,
+      "score": 54,
+      "descendants": 26,
+      "homepage": false,
       "time": 1796422846,
       "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
     },
     {
       "id": 50766453,
       "title": "Minimax M4 Benchmarks on Artificial Analysis",
-      "score": 41,
-      "descendants": 16,
-      "homepage": true,
+      "score": 61,
+      "descendants": 30,
+      "homepage": false,
       "time": 1796421218,
       "url": "https://artificialanalysis.ai/models/minimax-m4"
     },
     {
       "id": 50767100,
       "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "score": 273,
-      "descendants": 126,
+      "score": 436,
+      "descendants": 192,
       "homepage": true,
       "time": 1796420235,
       "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
@@ -76,8 +293,8 @@
     {
       "id": 50766754,
       "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "score": 25,
-      "descendants": 10,
+      "score": 33,
+      "descendants": 17,
       "homepage": false,
       "time": 1796419732,
       "url": "https://offlaneai.com/"
@@ -95,8 +312,8 @@
     {
       "id": 50765531,
       "title": "Who is accountable for the acts of AI systems?",
-      "score": 43,
-      "descendants": 62,
+      "score": 53,
+      "descendants": 67,
       "homepage": false,
       "time": 1796417135,
       "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility"
@@ -104,8 +321,8 @@
     {
       "id": 50765469,
       "title": "Show HN: Plastic disk force chain simulator",
-      "score": 20,
-      "descendants": 8,
+      "score": 24,
+      "descendants": 9,
       "homepage": false,
       "time": 1796414508,
       "url": "https://forcechains.jkool.dev/"
@@ -113,16 +330,16 @@
     {
       "id": 50765700,
       "title": "Measuring model capabilities for pacing the frontier",
-      "score": 138,
-      "descendants": 66,
-      "homepage": true,
+      "score": 168,
+      "descendants": 87,
+      "homepage": false,
       "time": 1796413547,
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
       "id": 50765576,
       "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-      "score": 29,
+      "score": 33,
       "descendants": 2,
       "homepage": false,
       "time": 1796413514,
@@ -131,35 +348,35 @@
     {
       "id": 50765708,
       "title": "C64 3D first person game written in assembly by an LLM",
-      "score": 103,
-      "descendants": 33,
-      "homepage": true,
+      "score": 120,
+      "descendants": 46,
+      "homepage": false,
       "time": 1796413345,
       "url": "https://github.com/needlestack/lest-c64"
     },
     {
       "id": 50765213,
       "title": "Rust (game) is being rewritten in C#",
-      "score": 79,
-      "descendants": 87,
-      "homepage": true,
+      "score": 124,
+      "descendants": 150,
+      "homepage": false,
       "time": 1796411490,
       "url": "https://rust.facepunch.com/news/skin-deep#RustEngine"
     },
     {
       "id": 50764816,
       "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "score": 115,
-      "descendants": 20,
-      "homepage": true,
+      "score": 144,
+      "descendants": 30,
+      "homepage": false,
       "time": 1796409843,
       "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/"
     },
     {
       "id": 50764602,
       "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "score": 170,
-      "descendants": 101,
+      "score": 224,
+      "descendants": 145,
       "homepage": true,
       "time": 1796409640,
       "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/"
@@ -167,8 +384,8 @@
     {
       "id": 50764457,
       "title": "Open Source Volumetric Capture",
-      "score": 120,
-      "descendants": 0,
+      "score": 160,
+      "descendants": 2,
       "homepage": true,
       "time": 1796409171,
       "url": "https://ritmps.github.io/chumps/"
@@ -176,16 +393,16 @@
     {
       "id": 50763966,
       "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-      "score": 74,
-      "descendants": 43,
-      "homepage": true,
+      "score": 91,
+      "descendants": 48,
+      "homepage": false,
       "time": 1796409037,
       "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html"
     },
     {
       "id": 50764421,
       "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-      "score": 30,
+      "score": 33,
       "descendants": 6,
       "homepage": false,
       "time": 1796408506,
@@ -194,8 +411,8 @@
     {
       "id": 50763534,
       "title": "Show HN: My little VHS digitization project that turned into a family archive",
-      "score": 19,
-      "descendants": 8,
+      "score": 23,
+      "descendants": 10,
       "homepage": false,
       "time": 1796408036,
       "url": "https://tapesplit.org"
@@ -203,8 +420,8 @@
     {
       "id": 50764364,
       "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "score": 207,
-      "descendants": 63,
+      "score": 252,
+      "descendants": 73,
       "homepage": true,
       "time": 1796407936,
       "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/"
@@ -212,8 +429,8 @@
     {
       "id": 50764475,
       "title": "Claude still falls for old jailbreak exploits",
-      "score": 303,
-      "descendants": 172,
+      "score": 369,
+      "descendants": 216,
       "homepage": true,
       "time": 1796407706,
       "url": "https://spectrum.ieee.org/anthropic-ipo-security"
@@ -221,8 +438,8 @@
     {
       "id": 50764235,
       "title": "Into which trinitarian heresy hath ye fallen?",
-      "score": 359,
-      "descendants": 263,
+      "score": 491,
+      "descendants": 355,
       "homepage": true,
       "time": 1796407367,
       "url": "https://blesswrong.com"
@@ -230,8 +447,8 @@
     {
       "id": 50763235,
       "title": "AI Victory Conditions",
-      "score": 34,
-      "descendants": 95,
+      "score": 35,
+      "descendants": 108,
       "homepage": false,
       "time": 1796405984,
       "url": "https://cottageindustry.ai/p/victory-conditions"
@@ -239,8 +456,8 @@
     {
       "id": 50763626,
       "title": "Icewind Dale",
-      "score": 168,
-      "descendants": 110,
+      "score": 195,
+      "descendants": 113,
       "homepage": false,
       "time": 1796405009,
       "url": "https://www.filfre.net/2026/12/icewind-dale/"
@@ -248,8 +465,8 @@
     {
       "id": 50763084,
       "title": "The spectrum between coding and vibe coding",
-      "score": 141,
-      "descendants": 90,
+      "score": 201,
+      "descendants": 115,
       "homepage": true,
       "time": 1796403961,
       "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
@@ -257,8 +474,8 @@
     {
       "id": 50762626,
       "title": "Where does the Fourier transform come from?",
-      "score": 53,
-      "descendants": 34,
+      "score": 56,
+      "descendants": 42,
       "homepage": false,
       "time": 1796403860,
       "url": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/"
@@ -266,8 +483,8 @@
     {
       "id": 50762625,
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "score": 220,
-      "descendants": 104,
+      "score": 300,
+      "descendants": 136,
       "homepage": true,
       "time": 1796403451,
       "url": "https://github.com/weavon/weavon"
@@ -275,17 +492,17 @@
     {
       "id": 50763308,
       "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "score": 179,
-      "descendants": 44,
-      "homepage": true,
+      "score": 208,
+      "descendants": 50,
+      "homepage": false,
       "time": 1796403249,
       "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve"
     },
     {
       "id": 50762554,
       "title": "HN Jobs Trends",
-      "score": 306,
-      "descendants": 172,
+      "score": 335,
+      "descendants": 180,
       "homepage": false,
       "time": 1796401703,
       "url": "https://hnjobs.mathieularose.com/"
@@ -293,8 +510,8 @@
     {
       "id": 50762585,
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "score": 763,
-      "descendants": 544,
+      "score": 899,
+      "descendants": 616,
       "homepage": true,
       "time": 1796401138,
       "url": "https://an.dywa.ng/ecc.html"
@@ -302,8 +519,8 @@
     {
       "id": 50762368,
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "score": 407,
-      "descendants": 152,
+      "score": 521,
+      "descendants": 178,
       "homepage": true,
       "time": 1796400202,
       "url": "https://cleanyour.tv"
@@ -311,7 +528,7 @@
     {
       "id": 50761865,
       "title": "US economy unexpectedly loses jobs in November with unemployment rate at 4%",
-      "score": 63,
+      "score": 68,
       "descendants": 18,
       "homepage": false,
       "time": 1796399662,
@@ -320,17 +537,17 @@
     {
       "id": 50761885,
       "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "score": 179,
-      "descendants": 44,
-      "homepage": true,
+      "score": 205,
+      "descendants": 50,
+      "homepage": false,
       "time": 1796399627,
       "url": "https://tarides.com/blog/2026-11-26-wax/"
     },
     {
       "id": 50761388,
       "title": "Richest 0.01% of Americans now hold more than in 1929",
-      "score": 553,
-      "descendants": 416,
+      "score": 571,
+      "descendants": 431,
       "homepage": false,
       "time": 1796396306,
       "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j"
@@ -338,8 +555,8 @@
     {
       "id": 50760716,
       "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "score": 247,
-      "descendants": 146,
+      "score": 262,
+      "descendants": 148,
       "homepage": false,
       "time": 1796395244,
       "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
@@ -347,8 +564,8 @@
     {
       "id": 50746915,
       "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-      "score": 92,
-      "descendants": 19,
+      "score": 100,
+      "descendants": 20,
       "homepage": false,
       "time": 1796395175,
       "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html"
@@ -356,17 +573,17 @@
     {
       "id": 50759957,
       "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-      "score": 660,
-      "descendants": 257,
-      "homepage": true,
+      "score": 687,
+      "descendants": 276,
+      "homepage": false,
       "time": 1796393796,
       "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
     },
     {
       "id": 50760374,
       "title": "Why aren't we working less?",
-      "score": 340,
-      "descendants": 478,
+      "score": 356,
+      "descendants": 492,
       "homepage": false,
       "time": 1796391855,
       "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/"
@@ -374,8 +591,8 @@
     {
       "id": 50760520,
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "score": 567,
-      "descendants": 319,
+      "score": 602,
+      "descendants": 336,
       "homepage": false,
       "time": 1796391822,
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
@@ -383,17 +600,17 @@
     {
       "id": 50759568,
       "title": "Got PQC?",
-      "score": 302,
-      "descendants": 157,
-      "homepage": true,
+      "score": 329,
+      "descendants": 164,
+      "homepage": false,
       "time": 1796390264,
       "url": "https://www.gotpqc.com"
     },
     {
       "id": 50760079,
       "title": "Ask HN: What non-AI products are you working on?",
-      "score": 66,
-      "descendants": 90,
+      "score": 76,
+      "descendants": 98,
       "homepage": false,
       "time": 1796388898,
       "url": "https://news.ycombinator.com/item?id=50760079"
@@ -401,8 +618,8 @@
     {
       "id": 50756452,
       "title": "Plain Text Accounting",
-      "score": 173,
-      "descendants": 67,
+      "score": 190,
+      "descendants": 71,
       "homepage": false,
       "time": 1796380283,
       "url": "https://plaintextaccounting.org/"
@@ -410,8 +627,8 @@
     {
       "id": 50756716,
       "title": "The Profound Benefits of Disrupting Your Circadian Rhythm",
-      "score": 42,
-      "descendants": 31,
+      "score": 46,
+      "descendants": 32,
       "homepage": false,
       "time": 1796378362,
       "url": "https://thoughtcurrents.substack.com/p/the-profound-benefits-of-disrupting"
@@ -419,8 +636,8 @@
     {
       "id": 50758542,
       "title": "An OS with no threads: The Actor Model",
-      "score": 295,
-      "descendants": 141,
+      "score": 335,
+      "descendants": 149,
       "homepage": true,
       "time": 1796378234,
       "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
@@ -428,26 +645,26 @@
     {
       "id": 50758376,
       "title": "How I almost found the eMudhra d=4 Private Key",
-      "score": 347,
-      "descendants": 71,
-      "homepage": true,
+      "score": 359,
+      "descendants": 76,
+      "homepage": false,
       "time": 1796376643,
       "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
     },
     {
       "id": 50757548,
       "title": "Avoiding embarrassment is getting expensive",
-      "score": 447,
-      "descendants": 251,
-      "homepage": true,
+      "score": 477,
+      "descendants": 267,
+      "homepage": false,
       "time": 1796375238,
       "url": "https://tornikeo.com/avoiding-embarrassment/"
     },
     {
       "id": 50757517,
       "title": "Intellectual Debt After Generative AI",
-      "score": 481,
-      "descendants": 344,
+      "score": 586,
+      "descendants": 396,
       "homepage": true,
       "time": 1796371336,
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
@@ -455,8 +672,8 @@
     {
       "id": 50757204,
       "title": "Future of Software Is Open Source",
-      "score": 202,
-      "descendants": 164,
+      "score": 204,
+      "descendants": 166,
       "homepage": false,
       "time": 1796368957,
       "url": "https://bexx.io/post/future-of-software-is-open-source/"
@@ -464,8 +681,8 @@
     {
       "id": 50756729,
       "title": "Keeping HTTPS Connections Safe in Chrome",
-      "score": 505,
-      "descendants": 278,
+      "score": 513,
+      "descendants": 280,
       "homepage": false,
       "time": 1796364044,
       "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
@@ -473,7 +690,7 @@
     {
       "id": 50741720,
       "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
-      "score": 54,
+      "score": 55,
       "descendants": 42,
       "homepage": false,
       "time": 1796360898,
@@ -482,8 +699,8 @@
     {
       "id": 50756365,
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "score": 358,
-      "descendants": 323,
+      "score": 364,
+      "descendants": 337,
       "homepage": false,
       "time": 1796359608,
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
@@ -491,7 +708,7 @@
     {
       "id": 50756380,
       "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "score": 147,
+      "score": 151,
       "descendants": 9,
       "homepage": false,
       "time": 1796358233,
@@ -509,8 +726,8 @@
     {
       "id": 50755297,
       "title": "Am I a developer or just a good Googler? (2013)",
-      "score": 178,
-      "descendants": 89,
+      "score": 182,
+      "descendants": 94,
       "homepage": false,
       "time": 1796356576,
       "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler"
@@ -518,7 +735,7 @@
     {
       "id": 50755933,
       "title": "Ask HN: What are you working on? (December 2026)",
-      "score": 15,
+      "score": 16,
       "descendants": 48,
       "homepage": false,
       "time": 1796354596,
@@ -527,8 +744,8 @@
     {
       "id": 50755448,
       "title": "Qwen4-35B-A3B",
-      "score": 968,
-      "descendants": 238,
+      "score": 986,
+      "descendants": 242,
       "homepage": false,
       "time": 1796351367,
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
@@ -555,8 +772,8 @@
     {
       "id": 50754860,
       "title": "I quit big tech to build with AI",
-      "score": 836,
-      "descendants": 461,
+      "score": 850,
+      "descendants": 468,
       "homepage": false,
       "time": 1796346237,
       "url": "https://drawsolve.com/blog/building-with-ai"
@@ -564,7 +781,7 @@
     {
       "id": 50754649,
       "title": "The post-quantum right answers for December 2026",
-      "score": 49,
+      "score": 50,
       "descendants": 18,
       "homepage": false,
       "time": 1796345487,
@@ -582,8 +799,8 @@
     {
       "id": 50754549,
       "title": "Personal Finance in Claude",
-      "score": 207,
-      "descendants": 204,
+      "score": 212,
+      "descendants": 208,
       "homepage": false,
       "time": 1796343821,
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
